@@ -11,10 +11,10 @@ return new class extends Migration
      */
     public function up(): void
     {
-         Schema::create('links', function (Blueprint $table) {
+        Schema::create('shorters', function (Blueprint $table) {
             $table->id();
-            $table->string("long-link");
-            $table->string("short-link");
+            $table->string('original-link');
+            $table->string('short-link');
             $table->timestamps();
         });
     }
@@ -24,6 +24,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        //
+        Schema::dropIfExists('shorters');
     }
 };
