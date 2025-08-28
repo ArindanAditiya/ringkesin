@@ -1,7 +1,7 @@
 <x-layout>
   
   <!-- Hero -->
-  <x-navabar></x-navabar>
+  <x-nav></x-nav>
 
   <!-- Hero -->
   <x-hero></x-hero>
