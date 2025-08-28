@@ -7,4 +7,10 @@ use Illuminate\Database\Eloquent\Model;
 class Shorter extends Model
 {
     //
+    protected $table = 'shorters';
+    protected $primaryKey = 'link-id';
+    protected $fillable = [
+        'original-link', 
+        'short-link'
+];
 }

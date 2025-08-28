@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('shorters', function (Blueprint $table) {
-            $table->id();
+            $table->id("shortlink-id");
             $table->string('original-link');
             $table->string('short-link');
             $table->timestamps();
