@@ -1,10 +1,21 @@
 const copyBtn = document.getElementById("copyBtn");
-const shortInput = document.getElementById("shortlink");
+const shortLink = document.getElementById("shortlink");
 const toast = document.getElementById("toast");
 
-copyBtn.addEventListener("click", () => {
+function copy() {
     // Copy ke clipboard
-    navigator.clipboard.writeText(shortInput.value);
+    shortLink.select();
+    shortLink.setSelectionRange(0, 99999); // For mobile devices
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        // Cara modern (browser baru + secure context)
+        navigator.clipboard.writeText(shortLink.value).catch((err) => {
+            console.error("Clipboard API gagal:", err);
+        });
+    } else {
+        //cara lama yang tidak disarankan tapi jalan di semua environment
+        document.execCommand("copy");
+    }
 
     // Ganti icon tombol jadi centang ✅
     copyBtn.innerHTML = '<i class="ri-check-line"></i>';
@@ -17,7 +28,7 @@ copyBtn.addEventListener("click", () => {
         toast.classList.add("hidden");
         copyBtn.innerHTML = '<i class="ri-file-copy-line"></i>'; // kembalikan icon
     }, 2000);
-});
+}
 
 //   Menu tab
 // --- TABS ---
@@ -54,3 +65,5 @@ tabBtns.forEach((btn) => {
 
 // Tab default saat load
 showTab("tab1");
+
+console.log("tes");

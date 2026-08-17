@@ -15,7 +15,6 @@
     {{-- main --}}
     {{ $slot }}
     
-  
-    <script src={{ asset("js/script.js") }}></script>
+    <script src={{ asset("js/ui-script.js") }}></script>
   </body>
 </html>
