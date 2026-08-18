@@ -1,6 +1,6 @@
 <x-layout>
   
-  <!-- Hero -->
+  <!-- Navbar -->
   <x-nav></x-nav>
 
   <!-- Hero -->
@@ -15,4 +15,7 @@
   <!-- Fiture -->
   <x-fiture></x-fiture>
 
-</x-layout>  
+  <!-- Footer -->
+  <x-footer></x-footer>
+
+</x-layout>
