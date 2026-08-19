@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('shorters', function (Blueprint $table) {
             $table->id("id");
-            $table->string('original_link');
+            $table->text('original_link');
             $table->string('short_link');
             $table->timestamp("expire_time");
             $table->timestamps();

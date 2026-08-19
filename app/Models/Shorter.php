@@ -10,7 +10,8 @@ class Shorter extends Model
     protected $table = 'shorters';
     protected $primaryKey = 'link-id';
     protected $fillable = [
-        'original-link', 
-        'short-link'
+        'original_link', 
+        'short_link',
+        "expire_time"
 ];
 }

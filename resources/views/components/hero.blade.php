@@ -1,14 +1,11 @@
-<section class="px-4 pt-12 pb-8 sm:pt-20 sm:pb-12 items-center flex flex-col mx-auto max-w-5xl">
-  <div class="inline-block bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
-    ✨ Cepat, Mudah, dan Gratis
-  </div>
+<section class="px-4 pt-6 pb-6 sm:pt-10 sm:pb-8 items-center flex flex-col mx-auto">
   
-  <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-5xl lg:text-6xl text-center">
-    Dari Ribet Jadi <span class="text-blue-600">Simple</span><br class="hidden sm:block" /> – Satu Klik Aja!
+  <h1 class="mb-4 text-4xl font-extrabold leading-tight tracking-tight text-gray-900 md:text-2xl lg:text-2xl text-center">
+    From Complicated to <span class="text-blue-600">Simple</span><br class="hidden sm:block" /> – Just One Click!
   </h1>
   
-  <p class="mb-10 text-lg sm:text-xl font-normal text-gray-500 max-w-2xl text-center leading-relaxed">
-    Jangan biarkan link panjang bikin ribet. Gunakan short link untuk tampilan lebih rapi, profesional, dan mudah dibagikan.
+  <p class="mb-6 text-base sm:text-lg font-normal text-gray-500 max-w-2xl text-center leading-relaxed">
+    Don't let long links make things complicated. Use short links for a neater, professional look that's easy to share.
   </p>
 
   <div class="flex flex-wrap justify-center gap-4 p-2 bg-gray-100/80 rounded-2xl sm:rounded-full backdrop-blur-sm border border-gray-200">

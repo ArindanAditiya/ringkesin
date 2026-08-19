@@ -11,14 +11,7 @@
       </a>
       <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-gray-500 sm:mb-0">
         <li>
-          <a href="#" class="hover:text-blue-600 me-4 md:me-6 transition-colors">Tentang Kami</a>
-        </li>
-        <li>
-          <a href="#" class="hover:text-blue-600 me-4 md:me-6 transition-colors">Kebijakan Privasi</a>
-        </li>
-        <li>
-          <a href="#" class="hover:text-blue-600 transition-colors">Kontak</a>
-        </li>
+        <a target="_blank" href="https://wgp-agency.vercel.app/" class="hover:text-blue-600 me-4 md:me-6 transition-colors">About Us</a>
       </ul>
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
